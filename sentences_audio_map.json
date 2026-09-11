@@ -1,10 +1,10 @@
 {
-  "Can the cow run fast?": "assets/audios/tts/fish_q_0_5e6b35cd.mp3",
+  "Can the cow eat grass?": "assets/audios/tts/fish_q_0_908c08fb.mp3",
   "Yes, it can.": "assets/audios/tts/fish_opt_9635b401.mp3",
   "No, it can't.": "assets/audios/tts/fish_opt_9dcd6713.mp3",
   "Yes, it drum.": "assets/audios/tts/fish_opt_04f6e00c.mp3",
-  "Can the spider swim?": "assets/audios/tts/fish_q_1_95239b77.mp3",
-  "Yes, it slide.": "assets/audios/tts/fish_opt_1d6a39fd.mp3",
+  "Can the duck swim?": "assets/audios/tts/fish_q_1_a4bbe956.mp3",
+  "No, it fly.": "assets/audios/tts/fish_opt_d072aefe.mp3",
   "Which word begins with Cc?": "assets/audios/tts/fish_q_2_063a46ac.mp3",
   "cat": "assets/audios/tts/fish_opt_d077f244.mp3",
   "goat": "assets/audios/tts/fish_opt_a94aa000.mp3",

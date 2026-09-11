@@ -1,0 +1,22 @@
+window.SENTENCES_AUDIO_MAP = {
+  "Can the cow eat grass?": "assets/audios/tts/fish_q_0_908c08fb.mp3",
+  "Yes, it can.": "assets/audios/tts/fish_opt_9635b401.mp3",
+  "No, it can't.": "assets/audios/tts/fish_opt_9dcd6713.mp3",
+  "Yes, it drum.": "assets/audios/tts/fish_opt_04f6e00c.mp3",
+  "Can the duck swim?": "assets/audios/tts/fish_q_1_a4bbe956.mp3",
+  "No, it fly.": "assets/audios/tts/fish_opt_d072aefe.mp3",
+  "Which word begins with Cc?": "assets/audios/tts/fish_q_2_063a46ac.mp3",
+  "cat": "assets/audios/tts/fish_opt_d077f244.mp3",
+  "goat": "assets/audios/tts/fish_opt_a94aa000.mp3",
+  "pig": "assets/audios/tts/fish_opt_f74c6af4.mp3",
+  "Which word begins with Gg?": "assets/audios/tts/fish_q_3_1820bef7.mp3",
+  "police": "assets/audios/tts/fish_opt_814989b9.mp3",
+  "catch": "assets/audios/tts/fish_opt_a8982eb2.mp3",
+  "Which word has L-blend cl?": "assets/audios/tts/fish_q_4_a48e9113.mp3",
+  "clock": "assets/audios/tts/fish_opt_05531b19.mp3",
+  "bread": "assets/audios/tts/fish_opt_dba7b12a.mp3",
+  "train": "assets/audios/tts/fish_opt_61b3a8fa.mp3",
+  "Which word has R-blend tr?": "assets/audios/tts/fish_q_5_d05b1ccc.mp3",
+  "blue": "assets/audios/tts/fish_opt_48d62159.mp3",
+  "glass": "assets/audios/tts/fish_opt_2570c919.mp3"
+};
