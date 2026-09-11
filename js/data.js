@@ -1,17 +1,18 @@
 /**
- * ALICE ESL Phonics P4 - Mighty Fish 3D 海底探險題庫資料
+ * ALICE ESL Phonics P4 - 大魚吃小魚英文冒險題庫 (data.js)
  * 課本學習範圍：Page 04 - 12
  * 主題：Farm Animals, Beginning Sounds & Consonant Blends
  */
 
-const P4_FISH_QUESTIONS = [
+window.BOOK_ID = "P4";
+const FISH_QUESTIONS = [
   {
     "id": "fish-qa-1",
     "type": "QA",
     "source": "ALICE ESL Phonics P4 Page 04 - 12",
-    "questionEn": "Can the cow run fast?",
-    "questionZh": "乳牛能跑得快嗎？",
-    "speechText": "Can the cow run fast?",
+    "questionEn": "Can the cow eat grass?",
+    "questionZh": "母牛會吃草嗎？",
+    "speechText": "Can the cow eat grass?",
     "options": [
       "Yes, it can.",
       "No, it can't.",
@@ -19,23 +20,23 @@ const P4_FISH_QUESTIONS = [
     ],
     "correct": "Yes, it can.",
     "audioFallback": "P4_flashcards_audios/P4_cow.mp3",
-    "voiceType": "speech"
+    "theme": "Farm Animals, Beginning Sounds & Consonant Blends"
   },
   {
     "id": "fish-qa-2",
     "type": "QA",
     "source": "ALICE ESL Phonics P4 Page 04 - 12",
-    "questionEn": "Can the spider swim?",
-    "questionZh": "蜘蛛會游泳嗎？",
-    "speechText": "Can the spider swim?",
+    "questionEn": "Can the duck swim?",
+    "questionZh": "鴨子會游泳嗎？",
+    "speechText": "Can the duck swim?",
     "options": [
-      "No, it can't.",
       "Yes, it can.",
-      "Yes, it slide."
+      "No, it can't.",
+      "No, it fly."
     ],
-    "correct": "No, it can't.",
-    "audioFallback": "P4_flashcards_audios/P4_spider.mp3",
-    "voiceType": "speech"
+    "correct": "Yes, it can.",
+    "audioFallback": "P4_flashcards_audios/P4_duck.mp3",
+    "theme": "Farm Animals, Beginning Sounds & Consonant Blends"
   },
   {
     "id": "fish-qa-3",
@@ -51,7 +52,7 @@ const P4_FISH_QUESTIONS = [
     ],
     "correct": "cat",
     "audioFallback": "P4_flashcards_audios/P4_cat.mp3",
-    "voiceType": "speech"
+    "theme": "Farm Animals, Beginning Sounds & Consonant Blends"
   },
   {
     "id": "fish-qa-4",
@@ -67,7 +68,7 @@ const P4_FISH_QUESTIONS = [
     ],
     "correct": "goat",
     "audioFallback": "P4_flashcards_audios/P4_goat.mp3",
-    "voiceType": "speech"
+    "theme": "Farm Animals, Beginning Sounds & Consonant Blends"
   },
   {
     "id": "fish-qa-5",
@@ -83,7 +84,7 @@ const P4_FISH_QUESTIONS = [
     ],
     "correct": "clock",
     "audioFallback": "P4_flashcards_audios/P4_clock.mp3",
-    "voiceType": "speech"
+    "theme": "Farm Animals, Beginning Sounds & Consonant Blends"
   },
   {
     "id": "fish-qa-6",
@@ -99,21 +100,10 @@ const P4_FISH_QUESTIONS = [
     ],
     "correct": "train",
     "audioFallback": "P4_flashcards_audios/P4_train.mp3",
-    "voiceType": "speech"
+    "theme": "Farm Animals, Beginning Sounds & Consonant Blends"
   }
 ];
 
 if (typeof window !== "undefined") {
-  window.P1_FISH_QUESTIONS = P4_FISH_QUESTIONS;
-  window.P4_FISH_QUESTIONS = P4_FISH_QUESTIONS;
-  window.P1_QUESTIONS_DATA = P4_FISH_QUESTIONS;
-  window.P4_QUESTIONS_DATA = P4_FISH_QUESTIONS;
-}
-
-if (typeof module !== "undefined" && module.exports) {
-  module.exports = {
-    P1_FISH_QUESTIONS: P4_FISH_QUESTIONS,
-    P4_FISH_QUESTIONS,
-    P1_QUESTIONS_DATA: P4_FISH_QUESTIONS
-  };
+  window.FISH_QUESTIONS = FISH_QUESTIONS;
 }
